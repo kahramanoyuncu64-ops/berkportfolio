@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0b0b" />
+  <meta name="description" content="Berk Yüker — işletmeniz için dikkat çeken Reels videoları." />
+  <link rel="canonical" href="https://berkyuker.com/" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:url" content="https://berkyuker.com/" />
+  <meta property="og:title" content="Berk Yüker — Reels Videographer" />
+  <meta property="og:description" content="İşletmenizi görünür kılan Reels videoları." />
+  <meta property="og:image" content="https://berkyuker.com/assets/hero-sunset.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Berk Yüker — Reels Videographer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Berk Yüker — Videographer",
+      "url": "https://berkyuker.com/",
+      "description": "İşletmeler için Reels, TikTok ve dikey video prodüksiyonu.",
+      "areaServed": "İstanbul",
+      "sameAs": ["https://www.instagram.com/berkyukerr/"]
+    }
+  </script>
+  <style>
+    :root {
+      --ink: #0b0b0b;
+      --paper: #f3f0ea;
+      --lime: #c7ff38;
+      --muted: #aaa8a1;
+      --line: rgba(255,255,255,.15);
+      --ease: cubic-bezier(.2,.8,.2,1);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--ink); color: var(--paper); font-family: Manrope, Arial, sans-serif; overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+    .mono { font-family: "DM Mono", monospace; letter-spacing: .02em; }
+    .container { width: min(1220px, calc(100% - 48px)); margin: 0 auto; }
+    .pill { display: inline-flex; align-items: center; gap: 9px; font: 11px "DM Mono", monospace; text-transform: uppercase; letter-spacing: .1em; }
+    .pill i { display: block; width: 8px; height: 8px; border-radius: 100%; background: var(--lime); box-shadow: 0 0 0 5px rgba(199,255,56,.12); }
+
+    nav { position: absolute; z-index: 5; top: 0; left: 0; width: 100%; transition: background .3s var(--ease), backdrop-filter .3s var(--ease), transform .3s var(--ease); }
+    nav.scrolled { position: fixed; background: rgba(11,11,11,.75); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+    .nav-in { height: 88px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); transition: height .3s var(--ease); }
+    nav.scrolled .nav-in { height: 70px; }
+    .logo { font-size: 21px; line-height: .83; font-weight: 800; letter-spacing: -.08em; }
+    .logo span { display: block; padding-left: 20px; }
+    .nav-links { display: flex; align-items: center; gap: 28px; font-size: 12px; font-weight: 700; }
+    .nav-links a { opacity: .72; transition: opacity .2s; }
+    .nav-links a:hover { opacity: 1; }
+    .nav-cta { padding: 11px 16px; border-radius: 100px; color: var(--ink); background: var(--lime); opacity: 1 !important; }
+    .menu { display: none; border: none; color: var(--paper); padding: 8px; background: none; font: 12px "DM Mono", monospace; }
+
+    .hero { position: relative; min-height: 790px; isolation: isolate; display: flex; align-items: end; overflow: hidden; }
+    .hero::before { content: ""; position: absolute; inset: 0; z-index: -3; background: linear-gradient(90deg, rgba(11,11,11,.97) 0%, rgba(11,11,11,.65) 42%, rgba(11,11,11,.18) 70%, rgba(11,11,11,.62) 100%), linear-gradient(0deg, var(--ink) 0%, transparent 36%); }
+    .hero::after { content: ""; position: absolute; inset: 0; z-index: -2; opacity: .73; background: url('assets/hero-sunset.jpg') center/cover; filter: saturate(.76) contrast(1.1); }
+    .grain { pointer-events: none; position: absolute; z-index: -1; inset: 0; opacity: .16; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E"); }
+    .hero-content { width: 100%; padding: 158px 0 64px; }
+    .hero-topline { margin-bottom: 26px; }
+    h1 { max-width: 1010px; margin: 0; font-size: clamp(53px, 8vw, 119px); font-weight: 700; line-height: .87; letter-spacing: -.076em; }
+    h1 em { color: var(--lime); font-family: "Playfair Display", Georgia, serif; font-size: 1.12em; font-weight: 600; letter-spacing: -.07em; }
+    .hero-bottom { margin-top: 43px; display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 28px; }
+    .hero-bottom p { width: min(385px, 100%); margin: 0; color: rgba(243,240,234,.8); font-size: 16px; line-height: 1.6; }
+    .hero-actions { display: flex; align-items: center; justify-content: end; gap: 22px; }
+    .circle-link { width: 148px; height: 148px; border: 1px solid rgba(243,240,234,.45); border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 700; text-align: center; line-height: 1.25; transition: .35s var(--ease); }
+    .circle-link:hover { background: var(--lime); color: var(--ink); transform: rotate(8deg) scale(1.05); border-color: var(--lime); }
+    .vertical-label { position: absolute; right: 23px; bottom: 42px; writing-mode: vertical-rl; transform: rotate(180deg); font: 10px "DM Mono", monospace; letter-spacing: .14em; color: rgba(243,240,234,.65); }
+    .scroll { display: flex; align-items: center; gap: 12px; font: 10px "DM Mono", monospace; letter-spacing: .08em; color: rgba(243,240,234,.65); }
+    .scroll span { display: inline-block; width: 36px; height: 1px; background: var(--lime); }
+
+    .ticker { background: var(--lime); color: var(--ink); overflow: hidden; white-space: nowrap; transform: rotate(-1.5deg) scale(1.025); position: relative; z-index: 2; }
+    .ticker-in { display: flex; width: max-content; padding: 14px 0; animation: tick 28s linear infinite; font-size: 14px; font-weight: 800; letter-spacing: -.03em; }
+    .ticker-in span { padding: 0 29px; }
+    .ticker-in b { font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: 18px; }
+    @keyframes tick { to { transform: translateX(-50%); } }
+
+    section { padding: 128px 0; }
+    .eyebrow { color: var(--muted); font: 11px "DM Mono", monospace; letter-spacing: .1em; text-transform: uppercase; }
+    .section-head { display: grid; grid-template-columns: 24% 1fr; gap: 35px; margin-bottom: 58px; }
+    h2 { margin: -10px 0 0; max-width: 820px; font-size: clamp(39px, 5vw, 69px); font-weight: 700; letter-spacing: -.07em; line-height: .95; }
+    h2 em { font-family: "Playfair Display", Georgia, serif; font-weight: 600; }
+
+    .intro { background: var(--paper); color: var(--ink); }
+    .intro .eyebrow { color: #74716c; }
+    .intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; padding-top: 20px; }
+    .intro-grid p { max-width: 440px; font-size: 18px; line-height: 1.65; margin: 0; }
+    .intro-grid p + p { font-size: 13px; padding-top: 8px; color: #5d5a55; max-width: 300px; }
+    .service-list { border-top: 1px solid #c9c5bd; margin-top: 75px; }
+    .service { display: grid; grid-template-columns: 66px 1fr 1fr auto; align-items: center; min-height: 92px; border-bottom: 1px solid #c9c5bd; gap: 20px; transition: .2s; }
+    .service:hover { padding-left: 14px; background: #e8e4dc; }
+    .service-num { font: 12px "DM Mono", monospace; color: #79756d; }
+    .service h3 { margin: 0; font-size: 24px; letter-spacing: -.05em; }
+    .service p { margin: 0; font-size: 13px; color: #69655f; }
+    .arrow { font-size: 23px; transition: transform .2s; }
+    .service:hover .arrow { transform: translate(5px,-5px); }
+
+    .work { background: #181817; }
+    .work .section-head { margin-bottom: 44px; }
+    .project-grid { display: grid; grid-template-columns: 1.14fr .86fr; gap: 18px; }
+    .project { min-height: 555px; position: relative; isolation: isolate; padding: 23px; overflow: hidden; display: flex; justify-content: space-between; flex-direction: column; }
+    .project::before { content: ""; position: absolute; z-index: -2; inset: 0; background: center/cover; transition: transform .7s var(--ease); }
+    .project::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.75), transparent 54%); }
+    .project:hover::before { transform: scale(1.06); }
+    .project:nth-child(1)::before { background-image: url('assets/coast.jpg'); }
+    .project:nth-child(2)::before { background-image: url('assets/night-cars.jpg'); }
+    .project:nth-child(3)::before { background-image: url('assets/palms.jpg'); }
+    .project:nth-child(4)::before { background-image: url('assets/twilight-drive.jpg'); }
+    .project:nth-child(3) { grid-column: span 1; min-height: 420px; }
+    .project:nth-child(4) { min-height: 420px; }
+    .project-tag { align-self: flex-start; padding: 8px 12px; backdrop-filter: blur(8px); background: rgba(12,12,12,.46); border-radius: 20px; color: white; font: 10px "DM Mono", monospace; }
+    .project-info { display: flex; justify-content: space-between; align-items: end; gap: 12px; }
+    .project h3 { font-size: 28px; margin: 0; letter-spacing: -.06em; }
+    .play { width: 45px; height: 45px; border-radius: 50%; display: grid; place-items: center; background: var(--lime); color: var(--ink); font-size: 13px; transition: transform .2s; }
+    .project:hover .play { transform: scale(1.12); }
+    .video-note { margin-top: 25px; color: var(--muted); font: 11px "DM Mono", monospace; }
+
+    .process { background: var(--paper); color: var(--ink); }
+    .process .eyebrow { color: #74716c; }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #c9c5bd; }
+    .step { padding: 25px 26px 24px 0; min-height: 260px; border-bottom: 1px solid #c9c5bd; position: relative; }
+    .step:nth-child(3n+2), .step:nth-child(3n+3) { padding-left: 25px; border-left: 1px solid #c9c5bd; }
+    .step .number { font: 12px "DM Mono", monospace; color: #77736c; }
+    .step h3 { position: absolute; bottom: 21px; margin: 0; font-size: 25px; letter-spacing: -.06em; }
+    .step p { margin: 33px 0 0; max-width: 250px; color: #68645e; font-size: 13px; line-height: 1.55; }
+
+    .packages { background: #111; }
+    .packages .section-head { align-items: end; }
+    .packages-intro { margin: 0; max-width: 310px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+    .cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: #333; border: 1px solid #333; }
+    .card { min-height: 510px; background: #111; padding: 27px; display: flex; flex-direction: column; }
+    .card.featured { background: var(--lime); color: var(--ink); }
+    .card-top { display: flex; justify-content: space-between; align-items: start; }
+    .card h3 { margin: 0; font-size: 26px; letter-spacing: -.06em; }
+    .card-tag { color: #878781; font: 10px "DM Mono", monospace; text-transform: uppercase; }
+    .featured .card-tag { color: #536814; }
+    .price { margin-top: 74px; letter-spacing: -.08em; line-height: 1; font-size: 49px; font-weight: 800; }
+    .price small { font-size: 14px; font-weight: 600; letter-spacing: -.03em; }
+    .subprice { margin: 10px 0 0; min-height: 33px; color: #888; font-size: 11px; line-height: 1.5; }
+    .featured .subprice { color: #536814; }
+    .features { list-style: none; padding: 0; margin: auto 0 26px; border-top: 1px solid #393939; }
+    .featured .features { border-color: rgba(11,11,11,.23); }
+    .features li { border-bottom: 1px solid #393939; padding: 10px 0; font-size: 12px; }
+    .featured .features li { border-color: rgba(11,11,11,.23); }
+    .features li::before { content: "↗"; padding-right: 9px; color: var(--lime); }
+    .featured .features li::before { color: var(--ink); }
+    .card a { border: 1px solid #606060; padding: 14px 12px; display: flex; align-items: center; justify-content: space-between; font-size: 12px; font-weight: 800; transition: .2s; }
+    .card a:hover { background: var(--paper); border-color: var(--paper); color: var(--ink); }
+    .featured a { border-color: var(--ink); }
+    .featured a:hover { background: var(--ink); color: var(--lime); }
+    .package-footnote { color: #777; margin: 17px 0 0; font-size: 11px; }
+
+    .quote { background: #d84222; color: #160b08; padding: 108px 0; }
+    .quote-grid { display: grid; grid-template-columns: 22% 1fr; }
+    .quote q { display: block; max-width: 950px; margin: 0; font: 600 clamp(37px,5.4vw,70px)/1.02 "Playfair Display", Georgia, serif; letter-spacing: -.05em; }
+    .quote q::before, .quote q::after { content: ""; }
+    .quote cite { display: block; margin-top: 29px; font: 11px "DM Mono", monospace; font-style: normal; letter-spacing: .1em; text-transform: uppercase; }
+
+    .contact { min-height: 660px; display: flex; align-items: center; position: relative; background: var(--paper); color: var(--ink); overflow: hidden; }
+    .contact::after { content: "BY"; position: absolute; z-index: 0; bottom: -110px; right: -20px; font-size: min(38vw,500px); line-height: .8; font-weight: 800; letter-spacing: -.15em; color: #e2ded5; }
+    .contact-in { position: relative; z-index: 1; width: 100%; }
+    .contact h2 { max-width: 960px; font-size: clamp(54px,8.3vw,112px); }
+    .contact h2 em { color: #d84222; }
+    .contact-bottom { margin-top: 57px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .email { font-size: clamp(18px, 2vw, 28px); font-weight: 700; letter-spacing: -.05em; border-bottom: 1px solid #77726b; }
+    .contact-links { display: flex; gap: 20px; font: 11px "DM Mono", monospace; }
+    .contact-links a { border-bottom: 1px solid #77726b; }
+
+    footer { background: var(--ink); color: var(--paper); }
+    .footer-in { min-height: 88px; display: flex; justify-content: space-between; align-items: center; color: #7b7b76; font: 10px "DM Mono", monospace; }
+    .footer-in a { color: var(--lime); }
+    .toast { position: fixed; z-index: 10; bottom: 25px; left: 50%; transform: translate(-50%, 100px); padding: 13px 17px; background: var(--lime); color: var(--ink); border-radius: 100px; font-size: 12px; font-weight: 800; box-shadow: 0 10px 30px rgba(0,0,0,.35); opacity: 0; transition: .4s var(--ease); }
+    .toast.show { transform: translate(-50%, 0); opacity: 1; }
+
+    @media (max-width: 760px) {
+      .container { width: min(100% - 36px, 600px); }
+      .nav-in { height: 72px; }
+      .nav-links { position: absolute; display: none; top: 72px; left: 18px; right: 18px; padding: 19px; background: #171717; border: 1px solid #2d2d2d; flex-direction: column; align-items: stretch; gap: 18px; }
+      .nav-links.open { display: flex; }
+      .nav-links .nav-cta { text-align: center; }
+      .menu { display: block; }
+      .hero { min-height: 730px; }
+      .hero::after { background-position: 60% center; }
+      .hero-content { padding: 140px 0 35px; }
+      .hero-bottom { grid-template-columns: 1fr; margin-top: 33px; gap: 24px; }
+      .hero-actions { justify-content: space-between; }
+      .circle-link { width: 110px; height: 110px; }
+      .vertical-label { display: none; }
+      section { padding: 80px 0; }
+      .section-head, .intro-grid, .quote-grid { grid-template-columns: 1fr; gap: 22px; }
+      .section-head { margin-bottom: 42px; }
+      h2 { margin: 0; }
+      .service { grid-template-columns: 38px 1fr auto; gap: 10px; padding: 17px 0; min-height: auto; }
+      .service p { display: none; }
+      .service h3 { font-size: 19px; }
+      .project-grid { grid-template-columns: 1fr; }
+      .project, .project:nth-child(3), .project:nth-child(4) { min-height: 420px; }
+      .steps { grid-template-columns: 1fr; }
+      .step, .step:nth-child(3n+2), .step:nth-child(3n+3) { padding: 21px 0; min-height: 195px; border-left: none; }
+      .cards { grid-template-columns: 1fr; }
+      .card { min-height: 465px; }
+      .price { margin-top: 50px; }
+      .quote { padding: 75px 0; }
+      .contact { min-height: 580px; }
+      .contact-bottom { align-items: start; flex-direction: column; }
+      .footer-in { min-height: 110px; align-items: start; justify-content: center; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-in">
+      <a href="#anasayfa" class="logo" aria-label="Berk Yüker ana sayfa">BERK<br><span>YÜKER</span></a>
+      <button class="menu" aria-label="Menüyü aç">MENÜ +</button>
+      <div class="nav-links">
+        <a href="#isler">İşler</a>
+        <a href="#paketler">Paketler</a>
+        <a href="#hakkimda">Süreç</a>
+        <a class="nav-cta" href="#iletisim">Projeni konuşalım ↗</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="anasayfa">
+      <div class="grain"></div>
+      <div class="container hero-content">
+        <div class="hero-topline pill"><i></i> İstanbul &amp; her yerde — 2026</div>
+        <h1>İşletmeni <em>görünür</em><br>kılan videolar.</h1>
+        <div class="hero-bottom">
+          <p>İnsanların kaydırmayı bıraktığı, markanızın hissini taşıyan Reels videoları çekiyorum.</p>
+          <div class="hero-actions">
+            <div class="scroll"><span></span> AŞAĞI KAYDIR</div>
+            <a href="#isler" class="circle-link">İŞLERİ<br>KEŞFET ↘</a>
+          </div>
+        </div>
+      </div>
+      <div class="vertical-label">INSTAGRAM REELS · TIKTOK · SHORTS</div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker-in">
+      <span>REELS ÇEKİMİ</span><b>✳</b><span>YARATICI KURGU</span><b>✳</b><span>MARKA HİKÂYESİ</span><b>✳</b><span>DİKEY VİDEO</span><b>✳</b><span>REELS ÇEKİMİ</span><b>✳</b><span>YARATICI KURGU</span><b>✳</b><span>MARKA HİKÂYESİ</span><b>✳</b><span>DİKEY VİDEO</span><b>✳</b>
+    </div></div>
+
+    <section class="intro" id="hakkimda">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">01 — HİZMETLER</div>
+          <h2>Bir ürün, bir mekân ya da bir fikir. <em>Hikâyesi varsa</em> izlenir.</h2>
+        </div>
+        <div class="intro-grid">
+          <p>İşletmeler için dikkat çeken kısa videolar üretiyorum. Önce hedef kitleni anlıyor, sonra markanı sıradan içeriklerden ayıran o anı yakalıyorum.</p>
+          <p>Kafe, restoran, güzellik, moda, emlak, spor ve daha fazlası. Kameraya iyi görünen değil; müşterine iyi hissettiren içerikler.</p>
+        </div>
+        <div class="service-list">
+          <div class="service"><span class="service-num">01</span><h3>Reels / TikTok</h3><p>Akışta duran, ritmi yüksek dikey videolar.</p><span class="arrow">↗</span></div>
+          <div class="service"><span class="service-num">02</span><h3>Ürün Hikâyeleri</h3><p>Detayı ve deneyimi merkeze alan içerikler.</p><span class="arrow">↗</span></div>
+          <div class="service"><span class="service-num">03</span><h3>Mekân &amp; Atmosfer</h3><p>İlk bakışta his bırakan mekân filmleri.</p><span class="arrow">↗</span></div>
+          <div class="service"><span class="service-num">04</span><h3>Etkinlik Özetleri</h3><p>Enerjiyi kaybetmeden kısa ve etkili anlatım.</p><span class="arrow">↗</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="isler">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">02 — SEÇİLİ İŞLER</div>
+          <h2>Bir bakışta <em>merak</em> uyandıran anlatılar.</h2>
+        </div>
+        <div class="project-grid">
+          <a class="project" href="https://www.instagram.com/berkyukerr/" target="_blank" rel="noreferrer" aria-label="Berk Yüker Instagram sayfasını aç">
+            <span class="project-tag">ATMOSPHERE · 2026</span><div class="project-info"><div><h3>Kıyı Sessizliği</h3><span class="mono" style="font-size:10px">LIFESTYLE</span></div><span class="play">↗</span></div>
+          </a>
+          <a class="project" href="https://www.instagram.com/berkyukerr/" target="_blank" rel="noreferrer" aria-label="Berk Yüker Instagram sayfasını aç">
+            <span class="project-tag">AUTOMOTIVE · 2026</span><div class="project-info"><div><h3>After<br>Dark</h3><span class="mono" style="font-size:10px">OTOMOTİV</span></div><span class="play">↗</span></div>
+          </a>
+          <a class="project" href="https://www.instagram.com/berkyukerr/" target="_blank" rel="noreferrer" aria-label="Berk Yüker Instagram sayfasını aç">
+            <span class="project-tag">NATURAL LIGHT · 2026</span><div class="project-info"><div><h3>Soft Light</h3><span class="mono" style="font-size:10px">ATMOSFER</span></div><span class="play">↗</span></div>
+          </a>
+          <a class="project" href="https://www.instagram.com/berkyukerr/" target="_blank" rel="noreferrer" aria-label="Berk Yüker Instagram sayfasını aç">
+            <span class="project-tag">TWILIGHT · 2026</span><div class="project-info"><div><h3>Twilight Drive</h3><span class="mono" style="font-size:10px">LIFESTYLE</span></div><span class="play">↗</span></div>
+          </a>
+        </div>
+        <div class="video-note">FOTOĞRAF SEÇKİSİ — BERK YÜKER · DAHA FAZLASI İÇİN INSTAGRAM'A GİT ↗</div>
+      </div>
+    </section>
+
+    <section class="process">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">03 — NASIL ÇALIŞIYORUZ</div>
+          <h2>Fikirden yayına, <em>net ve hızlı</em> bir süreç.</h2>
+        </div>
+        <div class="steps">
+          <article class="step"><span class="number">01 / 03</span><p>İşletmeni, hedefini ve içerikten beklentini 15 dakikalık kısa bir görüşmeyle konuşuyoruz.</p><h3>Tanışalım</h3></article>
+          <article class="step"><span class="number">02 / 03</span><p>Konsepti, çekim planını ve o gün ihtiyaç duyacağımız detayları birlikte netleştiriyoruz.</p><h3>Planlayalım</h3></article>
+          <article class="step"><span class="number">03 / 03</span><p>Çekiyor, müzik ve ritimle kurguluyor, paylaşmaya hazır videolarını teslim ediyorum.</p><h3>Yayınlayalım</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="packages" id="paketler">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">04 — PAKETLER</div>
+          <div><h2>İçeriğin için doğru <em>ritmi</em> seç.</h2><p class="packages-intro">Tüm paketlerde çekim, profesyonel kurgu, trend müzik ve 9:16 teslim dahildir.</p></div>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-top"><h3>Spot</h3><span class="card-tag">Tek çekim</span></div>
+            <div class="price">₺3.750 <small>/ başlangıç</small></div>
+            <p class="subprice">Yeni bir fikir ya da tek bir güçlü duyuru için.</p>
+            <ul class="features"><li>1 Reels videosu</li><li>1 saat çekim</li><li>1 revize hakkı</li><li>5 iş günü teslim</li></ul>
+            <a href="#iletisim">PAKETİ SOR <span>↗</span></a>
+          </article>
+          <article class="card featured">
+            <div class="card-top"><h3>Momentum</h3><span class="card-tag">En çok tercih edilen</span></div>
+            <div class="price">₺12.900 <small>/ paket</small></div>
+            <p class="subprice">Düzenli paylaşım için dengeli ve etkili başlangıç.</p>
+            <ul class="features"><li>4 Reels videosu</li><li>Yarım gün çekim</li><li>Konsept &amp; akış önerisi</li><li>Her video için 1 revize</li><li>7 iş günü teslim</li></ul>
+            <a href="#iletisim">PAKETİ SOR <span>↗</span></a>
+          </article>
+          <article class="card">
+            <div class="card-top"><h3>Signature</h3><span class="card-tag">Aylık içerik</span></div>
+            <div class="price">₺22.900 <small>/ paket</small></div>
+            <p class="subprice">Markasını her hafta görünür tutmak isteyenler için.</p>
+            <ul class="features"><li>8 Reels videosu</li><li>Tam gün çekim</li><li>İçerik takvimi önerisi</li><li>Öncelikli teslim</li><li>Kapak görseli seçimi</li></ul>
+            <a href="#iletisim">PAKETİ SOR <span>↗</span></a>
+          </article>
+        </div>
+        <p class="package-footnote">* Fiyatlara şehir içi ulaşım dahildir. Drone, oyuncu, stüdyo, özel mekân ve şehir dışı çekimler için proje bazlı teklif hazırlanır.</p>
+      </div>
+    </section>
+
+    <section class="quote">
+      <div class="container quote-grid"><div class="eyebrow" style="color:#5a170b">05 — BAKIŞ AÇISI</div><div><q>İyi bir Reels, sadece izlenmez. İşletmenin kapısından içeri girme isteği uyandırır.</q><cite>BERK YÜKER — VIDEOGRAPHER</cite></div></div>
+    </section>
+
+    <section class="contact" id="iletisim">
+      <div class="container contact-in">
+        <div class="eyebrow" style="color:#77726b">06 — İLETİŞİM</div>
+        <h2>Bir sonraki<br>Reels'in <em>konuşulsun.</em></h2>
+        <div class="contact-bottom">
+          <a class="email" href="https://www.instagram.com/berkyukerr/" target="_blank" rel="noreferrer">@berkyukerr ↗</a>
+          <div class="contact-links"><a href="https://www.instagram.com/berkyukerr/" target="_blank" rel="noreferrer">INSTAGRAM'DAN ULAŞ ↗</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-in"><span>© 2026 BERK YÜKER</span><span>İŞLETMELER İÇİN VİDEO HİKÂYELERİ</span><a href="#anasayfa">YUKARI ÇIK ↑</a></div></footer>
+  <div class="toast" role="status">Mesaj taslağı hazır — iletişim bilgilerini kendi bilgilerinle güncelle.</div>
+  <script>
+    const siteNav = document.querySelector('nav');
+    const menu = document.querySelector('.menu');
+    const links = document.querySelector('.nav-links');
+    window.addEventListener('scroll', () => siteNav.classList.toggle('scrolled', window.scrollY > 40), { passive: true });
+    menu.addEventListener('click', () => {
+      links.classList.toggle('open');
+      menu.textContent = links.classList.contains('open') ? 'KAPAT −' : 'MENÜ +';
+    });
+    document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', () => {
+      links.classList.remove('open'); menu.textContent = 'MENÜ +';
+    }));
+    document.querySelectorAll('.card a').forEach(link => link.addEventListener('click', () => {
+      const toast = document.querySelector('.toast');
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 3600);
+    }));
+  </script>
+</body>
+</html>
